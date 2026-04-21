@@ -19,3 +19,6 @@ async function start() {
   console.log(`🚀 Server ready at ${url}`);
 }
 start();
+
+
+//Expand to use validations for the queries
