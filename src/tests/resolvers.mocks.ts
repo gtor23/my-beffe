@@ -1,4 +1,4 @@
-export const resolverMocks = {
+export const resolversAppointmentsMocks = {
     appointments: [
         {
             id: "apt-005",
@@ -10,4 +10,16 @@ export const resolverMocks = {
             status: "CONFIRMED"
         }
     ]
-}
+};
+
+export const resolversInvoicesMocks = {
+    invoices: [
+        {
+            id: "inv-003",
+            amount: 150.00,
+            dueDate: "2026-04-20",
+            status: "UNPAID",
+            description: "Lab Results - Panel A"
+        }
+    ]
+};
